@@ -1,0 +1,18 @@
+{
+  "name": "eth_account",
+  "version": "1.0.0",
+  "title": "مكتبة eth_account للغة APL",
+  "description": "حسابات إيثيريوم. كلمات عربية للغة APL تلف حزمة eth_account.",
+  "entry": "eth_account_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eth-account"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eth_account"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eth_account"
+}
